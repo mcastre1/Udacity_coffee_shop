@@ -22,7 +22,7 @@ The `./frontend` directory contains a complete Ionic frontend to consume the dat
 
 ### How to Run:
 The backend is just a flask application which can be ran with python, make sure you install all dependencies.
-    - py ./backend/src/api.py
+    - python -m src.api
 The frontend is a little more tricky, since it was built quite some time ago it will require older versions of node.
     - Make  sure youre using node version 14
     - Use npm start to run it
